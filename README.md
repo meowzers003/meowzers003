@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <p align="center">
-  <img src=".brudnak/nyan-cat.gif" alt="App Demo" width="500"/>
+  <img src="./brudnak/nyan-cat.gif" alt="App Demo" width="500"/>
 </p>
 
 <img src="https://gist.github.com/brudnak/aba00c9a1c92d226f68e8ad8ba1e0a40.js"></script>
